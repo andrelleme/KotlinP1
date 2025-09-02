@@ -1,0 +1,146 @@
+[
+    {
+        "merged": "com.example.flagquiz.app-merged_res-31:/drawable_flag_india.png.flat",
+        "source": "com.example.flagquiz.app-main-33:/drawable/flag_india.png"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\drawable_flag_india.png.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\drawable\\flag_india.png"
+    },
+    {
+        "merged": "com.example.flagquiz.app-merged_res-31:/drawable_flag_italy.png.flat",
+        "source": "com.example.flagquiz.app-main-33:/drawable/flag_italy.png"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\drawable_flag_japan.png.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\drawable\\flag_japan.png"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\drawable_flag_italy.png.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\drawable\\flag_italy.png"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\layout_activity_results.xml.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\layout\\activity_results.xml"
+    },
+    {
+        "merged": "com.example.flagquiz.app-merged_res-31:/drawable_flag_china.png.flat",
+        "source": "com.example.flagquiz.app-main-33:/drawable/flag_china.png"
+    },
+    {
+        "merged": "com.example.flagquiz.app-merged_res-31:/drawable_flag_spain.png.flat",
+        "source": "com.example.flagquiz.app-main-33:/drawable/flag_spain.png"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\layout_activity_quiz.xml.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\layout\\activity_quiz.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\drawable_flag_canada.png.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\drawable\\flag_canada.png"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\drawable_flag_spain.png.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\drawable\\flag_spain.png"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\layout_activity_welcome.xml.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\layout\\activity_welcome.xml"
+    },
+    {
+        "merged": "com.example.flagquiz.app-merged_res-31:/drawable_flag_brazil.png.flat",
+        "source": "com.example.flagquiz.app-main-33:/drawable/flag_brazil.png"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\drawable_flag_usa.png.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\drawable\\flag_usa.png"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\drawable_flag_germany.png.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\drawable\\flag_germany.png"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\drawable_flag_brazil.png.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\drawable\\flag_brazil.png"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.flagquiz.app-merged_res-31:/drawable_flag_usa.png.flat",
+        "source": "com.example.flagquiz.app-main-33:/drawable/flag_usa.png"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\drawable_flag_france.png.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\drawable\\flag_france.png"
+    },
+    {
+        "merged": "com.example.flagquiz.app-merged_res-31:/drawable_flag_france.png.flat",
+        "source": "com.example.flagquiz.app-main-33:/drawable/flag_france.png"
+    },
+    {
+        "merged": "com.example.flagquiz.app-merged_res-31:/drawable_flag_germany.png.flat",
+        "source": "com.example.flagquiz.app-main-33:/drawable/flag_germany.png"
+    },
+    {
+        "merged": "com.example.flagquiz.app-merged_res-31:/drawable_flag_canada.png.flat",
+        "source": "com.example.flagquiz.app-main-33:/drawable/flag_canada.png"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\drawable_flag_china.png.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\drawable\\flag_china.png"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-merged_res-31:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\andre\\.gradle\\daemon\\8.2\\com.example.flagquiz.app-main-33:\\mipmap-xhdpi\\ic_launcher.webp"
+    }
+]

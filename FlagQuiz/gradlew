@@ -1,0 +1,8 @@
+#!/usr/bin/env sh
+APP_BASE_NAME=`basename "$0"`
+APP_HOME=`dirname "$0"`
+JAVA_OPTS=""
+DEFAULT_JVM_OPTS=""
+CLASSPATH=$APP_HOME/gradle/wrapper/gradle-wrapper.jar
+# This is a minimal stub; Android Studio can regenerate wrapper scripts.
+exec sh -c "echo 'Use Android Studio to sync Gradle and run the project.'"

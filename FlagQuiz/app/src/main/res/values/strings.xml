@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FlagQuiz</string>
+    <string name="start">Start</string>
+    <string name="submit">Submit</string>
+    <string name="next">Next</string>
+    <string name="play_again">Play Again</string>
+</resources>

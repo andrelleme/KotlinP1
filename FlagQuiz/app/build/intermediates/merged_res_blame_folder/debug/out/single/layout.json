@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.flagquiz.app-mergeDebugResources-30:/layout/activity_welcome.xml",
+        "source": "com.example.flagquiz.app-main-33:/layout/activity_welcome.xml"
+    },
+    {
+        "merged": "com.example.flagquiz.app-mergeDebugResources-30:/layout/activity_results.xml",
+        "source": "com.example.flagquiz.app-main-33:/layout/activity_results.xml"
+    },
+    {
+        "merged": "com.example.flagquiz.app-mergeDebugResources-30:/layout/activity_quiz.xml",
+        "source": "com.example.flagquiz.app-main-33:/layout/activity_quiz.xml"
+    }
+]

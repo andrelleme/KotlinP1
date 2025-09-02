@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FlagQuiz</string>
+    <string name="next">Next</string>
+    <string name="play_again">Play Again</string>
+    <string name="start">Start</string>
+    <string name="submit">Submit</string>
+    <style name="Theme.FlagQuiz" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+</resources>
